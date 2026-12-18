@@ -1,0 +1,1 @@
+Standing rule from the user (28 Nov 2026): work every free make.fun bounty autonomously, skip paid ones, follow scout -> research -> build fresh -> test/mock-judge -> verify checks green -> submit and report results. This entry: best-card-game-20261218-0000, built fresh in a session started after the bounty opened.
